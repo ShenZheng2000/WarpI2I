@@ -46,6 +46,8 @@ Try the interactive demo directly in your browser — no installation needed:
 
 👉 **[https://huggingface.co/spaces/ShenZheng2000/WarpI2I-demo](https://huggingface.co/spaces/ShenZheng2000/WarpI2I-demo)**
 
+📦 **Model:** **[https://huggingface.co/ShenZheng2000/WarpI2I](https://huggingface.co/ShenZheng2000/WarpI2I)**
+
 The demo covers all three tasks via separate tabs:
 
 | Tab | Input | Options |
@@ -60,7 +62,6 @@ pip install gradio huggingface_hub
 python app.py
 # then open http://127.0.0.1:7860
 ```
-
 
 ## ⚙️ Installation
 
