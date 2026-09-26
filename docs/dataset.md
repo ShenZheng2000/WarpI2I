@@ -20,7 +20,7 @@ For **VITON-HD**, download test images from [here](https://drive.google.com/file
 For **ROADWork** (boston), download test images from [here](https://drive.google.com/file/d/11weqyiw3ODjwyG1aWklqYhVNk-hsOPwY/view?usp=drive_link).
 
 ### 1.3 Paired Train Data (Synthetic)
-Paired training data for **pix2pix-Turbo** is generated using our relighting pipeline. *The pipeline will be made public soon — stay tuned.*
+Paired training data for **pix2pix-Turbo** is generated using our relighting pipeline. The pipeline is included in another repo: [relighting](https://github.com/ShenZheng2000/relighting)
 
 
 <details><summary><strong>📂 Dataset Structure</strong></summary>
